@@ -1,0 +1,8 @@
+# {"seeds": [0, 1], "gpu": "NVIDIA GeForce RTX 4060 Ti", "torch": "2.12.0+cu130", "timm": "1.0.27", "sklearn": "1.8.0", "numpy": "2.4.6", "args": ["--target", "data/figshare", "--episodes", "episodes/figshare.json", "--method", "full"], "time": "2026-12-07T18:46:50"}
+target,method,variant,seed,unit,scenario,acc,qwk,nf_as_hf,n
+figshare,full,none,0,photo,C,0.7055435565154787,0.66754280796544,0.09151636606546426,6945
+figshare,full,none,0,photo,R,0.3888888888888889,0.24157566059497704,0.11139240506329114,1800
+figshare,full,none,0,photo,D,0.269000853970965,0.05218554405385545,0.6037735849056604,7026
+figshare,full,none,1,photo,C,0.7048236141108711,0.6562679337704493,0.09552438209752839,6945
+figshare,full,none,1,photo,R,0.37777777777777777,0.2748082950885211,0.09113924050632911,1800
+figshare,full,none,1,photo,D,0.266865926558497,0.0011925199285457433,0.6325719960278053,7026
